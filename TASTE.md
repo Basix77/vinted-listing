@@ -99,9 +99,10 @@ as you go.
 ## Defaults
 
 The three questions the skill asks on the first write. Answer them and it fills this in.
+Language and clothes are already answered, so on the first write only the closing line is left to ask.
 
 | | |
 |---|---|
-| **Listing language** | _unset_ — the language buyers on your Vinted site read |
-| **Clothes** | _unset_ — menswear or womenswear |
+| **Listing language** | German — selling on vinted.de |
+| **Clothes** | Womenswear and menswear |
 | **Closing line** | _unset_ — on or off; if on, which shape |

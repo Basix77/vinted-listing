@@ -43,8 +43,13 @@ REQUIRED = ("title", "description", "category", "brand", "size", "condition", "c
             "parcel_size")
 CONDITIONS = ("New with tags", "New without tags", "Very good", "Good", "Satisfactory")
 PARCELS = ("Small", "Medium", "Large")
+# How the German Sell form (vinted.de) names the stored English values, shown next to them in listings.md
+GERMAN = {"New with tags": "Neu, mit Etikett", "New without tags": "Neu, ohne Etikett",
+          "Very good": "Sehr gut", "Good": "Gut", "Satisfactory": "Zufriedenstellend",
+          "Small": "Klein", "Medium": "Mittel", "Large": "Groß"}
 ID_RE = re.compile(r"\d{3}")
 SLUG_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+HASHTAG_RE = re.compile(r"\w+")  # one word, no # or spaces; umlauts and ß are fine
 PHOTO_RE = re.compile(r"([^:/\\]+)(:label)?")
 # A filename organise has already written: <id>-<slug>-<nn>[-label]-<original name>
 ORGANISED_RE = re.compile(r"\d{3}-[a-z0-9]+(?:-[a-z0-9]+)*-\d{2}(?:-label)?-(.+)")
@@ -149,6 +154,13 @@ def validate(items):
                 problems.append(f"{tag}: {key} must be a list")
         if isinstance(item["colours"], list) and len(item["colours"]) > 2:
             problems.append(f"{tag}: at most 2 colours")
+        tags = item["hashtags"]
+        if isinstance(tags, list) and tags:
+            if not 3 <= len(tags) <= 7:
+                problems.append(f"{tag}: hashtags must be 3 to 7 words, or none (has {len(tags)})")
+            for t in tags:
+                if not (isinstance(t, str) and HASHTAG_RE.fullmatch(t) and t == t.lower()):
+                    problems.append(f"{tag}: hashtag {t!r} must be one lowercase word without #")
     return problems
 
 
@@ -272,6 +284,11 @@ def cmd_check(items=None):
     return 0
 
 
+def with_german(value):
+    value = text(value)
+    return f"{value} (DE: {GERMAN[value]})" if value in GERMAN else value
+
+
 def text(value):
     if isinstance(value, list):
         return ", ".join(str(v) for v in value)
@@ -290,8 +307,8 @@ def cmd_render(items=None):
         tags = i["hashtags"]
         hashtags = " ".join(f"#{t}" for t in tags) if isinstance(tags, list) else text(tags)
         fields = [("Category", text(i["category"])), ("Brand", text(i["brand"])), ("Size", size),
-                  ("Condition", text(i["condition"])), ("Colours", text(i["colours"])),
-                  ("Material", text(i["material"])), ("Parcel size", text(i["parcel_size"])),
+                  ("Condition", with_german(i["condition"])), ("Colours", text(i["colours"])),
+                  ("Material", text(i["material"])), ("Parcel size", with_german(i["parcel_size"])),
                   ("Hashtags", hashtags), ("Photos", text(i["folder"]))]
         out += [f"## {text(i['id'])} · {text(i['slug']).replace('-', ' ')}{flag}", "",
                 "**Title**", "", "```", text(i["title"]) or "(not written yet)", "```", "",

@@ -146,26 +146,54 @@ there when the listing is pasted in.
 
 ## Reference — Vinted vocab
 
-`condition` and `parcel_size` are stored in **English, exactly as listed here** — `check` rejects
-anything else. Pick the matching option on the Sell form in your own language when you paste.
-`category`, `colours` and `material` are free text: use your Sell form's own names.
+This workspace sells on **vinted.de**, womenswear and menswear.
 
-- Condition: New with tags · New without tags · Very good · Good · Satisfactory
-- Colours: Black, White, Grey, Beige, Cream, Brown, Khaki, Navy, Blue, Light blue, Turquoise,
-  Green, Dark green, Mint, Yellow, Mustard, Orange, Red, Burgundy, Pink, Rose, Purple, Lilac,
-  Silver, Gold, Multi
-- Material: Cotton, Polyester, Wool, Linen, Denim, Leather, Silk, Viscose, Nylon, Acrylic,
-  Cashmere, Elastane, Fleece, Corduroy
-- Parcel: Small (large envelope: tees, shirts, light knits) · Medium (shoebox: jeans, heavy
-  knits, light jackets) · Large (moving box: coats, boots)
-- Category leaves, menswear as the example: Plain t-shirts, Printed t-shirts, Striped t-shirts, Long-sleeved
-  t-shirts, Polo shirts, Vests; Plain shirts, Checked shirts, Striped shirts, Denim shirts,
-  Short-sleeved shirts; Crew neck jumpers, V-neck jumpers, Turtleneck jumpers, Cardigans,
-  Hoodies, Sweatshirts; Straight fit jeans, Slim fit jeans, Skinny jeans, Ripped jeans,
-  Wide-leg jeans; Chinos, Cargo trousers, Wide-leg trousers, Joggers, Shorts, Swim shorts;
-  Bomber jackets, Denim jackets, Leather jackets, Overshirts, Coats.
-  Selling womenswear, or another Vinted country: copy that Sell form's leaf names into this list
-  on the first run, replacing these.
+`condition` and `parcel_size` are stored in **English, exactly as listed here** — `check` rejects
+anything else. `listings.md` shows the German Sell form's name next to each, so pick that one when
+you paste. `category`, `colours` and `material` are free text: use the German names below.
+
+- Condition (stored → Sell form): New with tags → Neu, mit Etikett · New without tags → Neu, ohne
+  Etikett · Very good → Sehr gut · Good → Gut · Satisfactory → Zufriedenstellend
+- Parcel (stored → Sell form, names not yet checked against the form): Small → Klein (large
+  envelope: tees, shirts, light knits) · Medium → Mittel (shoebox: jeans, heavy knits, light
+  jackets) · Large → Groß (moving box: coats, boots)
+- Colours (Schwarz and Weiß seen on vinted.de, the rest not yet checked): Schwarz, Weiß, Grau,
+  Beige, Creme, Braun, Khaki, Marineblau, Blau, Hellblau, Türkis, Grün, Dunkelgrün, Mint, Gelb,
+  Senf, Orange, Rot, Bordeaux, Rosa, Rosé, Lila, Flieder, Silber, Gold, Mehrfarbig
+- Material (Baumwolle seen on vinted.de, the rest not yet checked): Baumwolle, Polyester, Wolle,
+  Leinen, Denim, Leder, Seide, Viskose, Nylon, Acryl, Kaschmir, Elasthan, Fleece, Cord
+- Category leaves, as vinted.de's catalogue names them (checked December 2026). Use the leaf;
+  where only a group is listed, pick the matching leaf on the Sell form.
+  - Damen › Tops & T-Shirts: Blusen, T-Shirts, Shirts, Bauchfreie Tops, Trägerhemden,
+    Langärmelige Blusen, Kurzärmelige Blusen, Bodys, Schulterfreie Tops, ¾-Blusen, Tuniken,
+    Neckholder-Tops, Westen, Schößchentops, Rollkragen
+  - Damen › Pullover & Strickpullover: Pullover, Hoodies & Sweaters, Strickjacken, Westen,
+    Boleros, Kimonos
+  - Damen › Kleider: Sommerkleider, Maxikleider, Minikleider, Midikleider, Kleine Schwarze,
+    Lässige Kleider, Winterkleider, Formelle & Business-Kleider, Für besondere Anlässe,
+    Jeanskleider, Trägerlose Kleider
+  - Damen › Röcke: Miniröcke, Knielange Röcke, Midiröcke, Maxiröcke, Asymmetrische Röcke
+  - Damen › Jeans: Röhrenjeans, Gerade geschnittene Jeans, Jeans mit hoher Taille, Schlaghosen,
+    Ripped Jeans, Boyfriend Jeans, Cropped Jeans
+  - Damen › Hosen & Leggings: Hosen mit weitem Bein, Gerade geschnittene Hosen, Leggings,
+    Röhrenhosen, Dreiviertel-Hosen & Chinos, Hosen nach Maß, Lederhosen, Pluderhosen
+  - Damen › Jacken & Mäntel › Jacken: Daunenjacken, Jeansjacken, Biker- & Racer-Jacken,
+    Steppjacken, Bomberjacken, Fleecejacken, Hemdjacken, Windbreaker, Ski- & Snowboard-Jacken,
+    Jacken im Military- & Utility-Stil, Collegejacken. Also under Jacken & Mäntel: Mäntel,
+    Westen, Capes & Ponchos
+  - Damen, groups only: Blazer & Anzüge, Activewear, Shorts, Jumpsuits & Playsuits, Bademode,
+    Skorts
+  - Herren › Tops & T-Shirts › T-Shirts: Bedruckte T-Shirts, Einfarbige T-Shirts, Langärmelige
+    T-Shirts, Gestreifte T-Shirts. Also under Tops & T-Shirts: Hemden, Polohemden, Westen
+  - Herren › Pullover & Sweater: Pullis & Hoodies, Sweater, Pullover mit Rundhalsausschnitt,
+    Kapuzenjacken, Pullover mit V-Ausschnitt, Strickpullover für den Winter, Strickjacken,
+    Rollkragenpullover, Westen, Lange Pullover
+  - Herren › Hosen: Jogging-Hosen, Chinos, Breit geschnittene Hosen, Multifunktionshosen, Hosen
+    mit enger Passform, Capri-Hosen
+  - Herren › Jacken & Mäntel: Jacken, Mäntel, Westen, Ponchos
+  - Herren, groups only: Jeans, Anzüge & Blazer, Shorts, Badebekleidung, Sportartikel
+  When the Sell form shows a name that differs from this list, use the form's name and correct it
+  here.
 
 ## Reference — listings.json
 
