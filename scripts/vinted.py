@@ -44,7 +44,7 @@ REQUIRED = ("title", "description", "category", "brand", "size", "condition", "c
 CONDITIONS = ("New with tags", "New without tags", "Very good", "Good", "Satisfactory")
 PARCELS = ("Small", "Medium", "Large")
 # How the German Sell form (vinted.de) names the stored English values, shown next to them in listings.md
-GERMAN = {"New with tags": "Neu mit Etikett", "New without tags": "Neu ohne Etikett",
+GERMAN = {"New with tags": "Neu, mit Etikett", "New without tags": "Neu, ohne Etikett",
           "Very good": "Sehr gut", "Good": "Gut", "Satisfactory": "Zufriedenstellend",
           "Small": "Klein", "Medium": "Mittel", "Large": "Groß"}
 ID_RE = re.compile(r"\d{3}")
