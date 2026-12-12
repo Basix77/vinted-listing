@@ -16,7 +16,8 @@ is in [TASTE.md](TASTE.md), and how to use it in [README.md](README.md).
 - Photos stay on this computer. Never upload them to a web service, a connector, a shared page or a
   repo. Previews go in `$TMPDIR`, never inside this folder.
 - Phone photos store the GPS location they were taken at. If photos must go anywhere besides Vinted,
-  use the `jpg/` copies from `scripts/heic_to_jpg.py`, which carry no location.
+  use the `jpg/` copies from `scripts/heic_to_jpg.py`, which carry no location (it copies HEIC, JPEG
+  and PNG alike).
 - No bots on Vinted: never use browser automation to fill in Vinted's Sell form or upload. The user
   uploads by hand.
 - There is no price field. Vinted recommends a price in the Sell form; the user sets it there.

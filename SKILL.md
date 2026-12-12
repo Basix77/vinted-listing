@@ -146,26 +146,35 @@ there when the listing is pasted in.
 
 ## Reference — Vinted vocab
 
-`condition` and `parcel_size` are stored in **English, exactly as listed here** — `check` rejects
-anything else. Pick the matching option on the Sell form in your own language when you paste.
-`category`, `colours` and `material` are free text: use your Sell form's own names.
+This workspace sells on **vinted.de**, womenswear and menswear.
 
-- Condition: New with tags · New without tags · Very good · Good · Satisfactory
-- Colours: Black, White, Grey, Beige, Cream, Brown, Khaki, Navy, Blue, Light blue, Turquoise,
-  Green, Dark green, Mint, Yellow, Mustard, Orange, Red, Burgundy, Pink, Rose, Purple, Lilac,
-  Silver, Gold, Multi
-- Material: Cotton, Polyester, Wool, Linen, Denim, Leather, Silk, Viscose, Nylon, Acrylic,
-  Cashmere, Elastane, Fleece, Corduroy
-- Parcel: Small (large envelope: tees, shirts, light knits) · Medium (shoebox: jeans, heavy
-  knits, light jackets) · Large (moving box: coats, boots)
-- Category leaves, menswear as the example: Plain t-shirts, Printed t-shirts, Striped t-shirts, Long-sleeved
-  t-shirts, Polo shirts, Vests; Plain shirts, Checked shirts, Striped shirts, Denim shirts,
-  Short-sleeved shirts; Crew neck jumpers, V-neck jumpers, Turtleneck jumpers, Cardigans,
-  Hoodies, Sweatshirts; Straight fit jeans, Slim fit jeans, Skinny jeans, Ripped jeans,
-  Wide-leg jeans; Chinos, Cargo trousers, Wide-leg trousers, Joggers, Shorts, Swim shorts;
-  Bomber jackets, Denim jackets, Leather jackets, Overshirts, Coats.
-  Selling womenswear, or another Vinted country: copy that Sell form's leaf names into this list
-  on the first run, replacing these.
+`condition` and `parcel_size` are stored in **English, exactly as listed here** — `check` rejects
+anything else. `listings.md` shows the German Sell form's name next to each, so pick that one when
+you paste. `category`, `colours` and `material` are free text: use the German names below.
+
+- Condition (stored → Sell form): New with tags → Neu mit Etikett · New without tags → Neu ohne
+  Etikett · Very good → Sehr gut · Good → Gut · Satisfactory → Zufriedenstellend
+- Parcel (stored → Sell form): Small → Klein (large envelope: tees, shirts, light knits) ·
+  Medium → Mittel (shoebox: jeans, heavy knits, light jackets) · Large → Groß (moving box: coats,
+  boots)
+- Colours: Schwarz, Weiß, Grau, Beige, Creme, Braun, Khaki, Marineblau, Blau, Hellblau, Türkis,
+  Grün, Dunkelgrün, Mint, Gelb, Senf, Orange, Rot, Bordeaux, Rosa, Rosé, Lila, Flieder, Silber,
+  Gold, Mehrfarbig
+- Material: Baumwolle, Polyester, Wolle, Leinen, Denim, Leder, Seide, Viskose, Nylon, Acryl,
+  Kaschmir, Elasthan, Fleece, Cord
+- Category leaves, Damen: Minikleider, Midikleider, Maxikleider; Miniröcke, Midiröcke, Maxiröcke;
+  T-Shirts, Blusen, Tops, Crop Tops, Bodys, Langarmshirts; Pullover, Strickjacken,
+  Kapuzenpullover, Sweatshirts; Mom Jeans, Straight Jeans, Skinny Jeans, Weite Jeans, Flared
+  Jeans; Leggings, Stoffhosen, Weite Hosen, Jogginghosen, Shorts, Jumpsuits; Jeansjacken,
+  Lederjacken, Blazer, Mäntel, Daunenjacken.
+- Category leaves, Herren: Unifarbene T-Shirts, Bedruckte T-Shirts, Gestreifte T-Shirts,
+  Langarmshirts, Poloshirts, Tanktops; Unifarbene Hemden, Karierte Hemden, Gestreifte Hemden,
+  Jeanshemden, Kurzarmhemden; Pullover mit Rundhalsausschnitt, Pullover mit V-Ausschnitt,
+  Rollkragenpullover, Strickjacken, Kapuzenpullover, Sweatshirts; Straight Fit Jeans, Slim Fit
+  Jeans, Skinny Jeans, Ripped Jeans, Weite Jeans; Chinos, Cargohosen, Weite Hosen, Jogginghosen,
+  Shorts, Badeshorts; Bomberjacken, Jeansjacken, Lederjacken, Overshirts, Mäntel.
+  These leaf names are a starting list, not copied from the live form. When the Sell form shows
+  a different name for a leaf, use the form's name and correct it here.
 
 ## Reference — listings.json
 

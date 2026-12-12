@@ -15,7 +15,7 @@ Requirements: an agent that can read files and view images, such as Claude Code,
 **1. Clone the repo and open the folder in your agent.**
 
 ```bash
-git clone https://github.com/stefanmanojlovic2/vinted-listing.git
+git clone https://github.com/Basix77/vinted-listing.git
 ```
 
 **2. Put your photos in `inbox/`.** Take a bunch of photos of each piece: the whole thing, close details, the label, any flaws. Order doesn't matter and subfolders are fine.
@@ -67,7 +67,7 @@ You teach it by saying no. Reject a line, say why in a few words, and both the l
 ## What it won't do
 
 - **Overwrite copy you've already got**, unless you say "rewrite".
-- **Send your photos anywhere.** They stay in the folder. The agent reads small local previews, and the originals only move when you upload them. If Vinted refuses your HEIC files, `python3 scripts/heic_to_jpg.py` makes JPEG copies that carry no EXIF, so no GPS.
+- **Send your photos anywhere.** They stay in the folder. The agent reads small local previews, and the originals only move when you upload them. `python3 scripts/heic_to_jpg.py` makes JPEG copies of every item photo (HEIC from an iPhone, JPEG or PNG from Android) that carry no EXIF, so no GPS. Upload those if Vinted refuses HEIC, or if you'd rather your location didn't travel with the photo.
 - **Touch Vinted.** You do the uploading.
 
 ## Repo structure
