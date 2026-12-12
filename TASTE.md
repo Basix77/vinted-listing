@@ -1,5 +1,7 @@
 # TASTE.md — your taste profile
 
+Confirmed-by: Basia (2026-12-12)
+
 > [SKILL.md](SKILL.md) loads this file before writing anything: how a listing sounds and what never
 > goes in. It ships **neutral**. The parts that are just craft (format, length, what a buyer needs)
 > are filled in and work from the first run. The parts that are voice
@@ -76,7 +78,11 @@ The skill writes into these two lists as you react. Both ship empty on purpose.
 
 **Approved** — lines you kept, so the skill can match them.
 
-_(empty — your first kept lines land here)_
+- "Für meinen Mann gekauft, war ihm aber zu groß, deshalb nie getragen." (Wrangler jacket, 2026-12-12)
+- "Mein Mann trägt sie nicht mehr, sie hängt nur noch im Schrank." (PLT jacket, 2026-12-12)
+
+Pattern: the real reason, plain and short, in her words translated to German. Ask her the reason
+per item; never invent one.
 
 **Rejected, and why** — the more useful list. The reason matters more than the line.
 
@@ -99,10 +105,9 @@ as you go.
 ## Defaults
 
 The three questions the skill asks on the first write. Answer them and it fills this in.
-Language and clothes are already answered, so on the first write only the closing line is left to ask.
 
 | | |
 |---|---|
 | **Listing language** | German — selling on vinted.de |
 | **Clothes** | Womenswear and menswear |
-| **Closing line** | _unset_ — on or off; if on, which shape |
+| **Closing line** | On — why you're selling ("Bought it for a wedding, wore it once, it deserves better."), in German, different on every item |
