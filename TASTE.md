@@ -1,5 +1,7 @@
 # TASTE.md — your taste profile
 
+Confirmed-by: Basia (2026-12-12)
+
 > [SKILL.md](SKILL.md) loads this file before writing anything: how a listing sounds and what never
 > goes in. It ships **neutral**. The parts that are just craft (format, length, what a buyer needs)
 > are filled in and work from the first run. The parts that are voice
@@ -99,10 +101,9 @@ as you go.
 ## Defaults
 
 The three questions the skill asks on the first write. Answer them and it fills this in.
-Language and clothes are already answered, so on the first write only the closing line is left to ask.
 
 | | |
 |---|---|
 | **Listing language** | German — selling on vinted.de |
 | **Clothes** | Womenswear and menswear |
-| **Closing line** | _unset_ — on or off; if on, which shape |
+| **Closing line** | On — why you're selling ("Bought it for a wedding, wore it once, it deserves better."), in German, different on every item |
