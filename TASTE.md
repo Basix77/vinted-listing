@@ -78,7 +78,11 @@ The skill writes into these two lists as you react. Both ship empty on purpose.
 
 **Approved** — lines you kept, so the skill can match them.
 
-_(empty — your first kept lines land here)_
+- "Für meinen Mann gekauft, war ihm aber zu groß, deshalb nie getragen." (Wrangler jacket, 2026-12-12)
+- "Mein Mann trägt sie nicht mehr, sie hängt nur noch im Schrank." (PLT jacket, 2026-12-12)
+
+Pattern: the real reason, plain and short, in her words translated to German. Ask her the reason
+per item; never invent one.
 
 **Rejected, and why** — the more useful list. The reason matters more than the line.
 
